@@ -1,4 +1,4 @@
-{% set version = "0.4.1" %}
+{% set version = "0.4.2" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/ggspectra_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/ggspectra/ggspectra_{{ version }}.tar.gz
-  sha256: 4776302e5451c63eb7cb43048ba1c57f7b81bfb23c52b621ddcfe5cca774b279
+  sha256: 03e471037e7fcfcca7df9624b71b62b4ec9ce0429e949d07c2d60bf3694af59d
 
 build:
   number: 0
