@@ -3,7 +3,7 @@
 
 package:
   name: r-ggspectra
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 03e471037e7fcfcca7df9624b71b62b4ec9ce0429e949d07c2d60bf3694af59d
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
